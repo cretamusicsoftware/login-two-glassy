@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<!-- Declares the document type as HTML5 -->
+
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Ensures proper rendering and touch zooming -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Glass Login Form - Creta</title>
+
+    <!-- Linking external CSS file -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Wrapper div for centering and styling the login form -->
+    <div class="wrapper">
+      <!-- Login form -->
+      <form action="#">
+        <h2>Login</h2>
+
+        <!-- Email input field -->
+        <div class="input-field">
+          <input type="text" required />
+          <label>Enter your email</label>
+        </div>
+
+        <!-- Password input field -->
+        <div class="input-field">
+          <input type="password" required />
+          <label>Enter your password</label>
+        </div>
+
+        <!-- Remember me + Forgot password section -->
+        <div class="forget">
+          <label for="remember">
+            <input type="checkbox" id="remember" />
+            <p>Remember me</p>
+          </label>
+
+          <!-- Forgot password link -->
+          <a href="#">Forgot password?</a>
+        </div>
+
+        <!-- Submit button -->
+        <button type="submit">Log In</button>
+
+        <!-- Registration link for new users -->
+        <div class="register">
+          <p>Don't have an account? <a href="#">Register</a></p>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
